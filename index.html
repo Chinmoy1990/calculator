@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Program ROI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.0/chart.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Wellness Program ROI Calculator</h1>
+        </header>
+        <main>
+            <div class="calculator-form">
+                <form id="roi-form">
+                    <div class="form-group">
+                        <label for="program-cost">Program Cost per Employee ($)</label>
+                        <input type="number" id="program-cost" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="num-employees">Number of Employees Participating</label>
+                        <input type="number" id="num-employees" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="avg-salary">Average Annual Employee Salary ($)</label>
+                        <input type="number" id="avg-salary" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sick-days-reduced">Annual Sick Days Reduced per Employee</label>
+                        <input type="number" id="sick-days-reduced" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="insurance-reduction">Health Insurance Premium Reduction (%)</label>
+                        <input type="number" id="insurance-reduction" step="0.1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="productivity-increase">Productivity Increase (%)</label>
+                        <input type="number" id="productivity-increase" step="0.1" required>
+                    </div>
+                    <button type="submit">Calculate ROI</button>
+                </form>
+            </div>
+
+            <div id="results-section" class="results-section" style="display: none;">
+                <h2>Results</h2>
+                <div class="results-grid">
+                    <div class="result-item">
+                        <p>Total Program Cost:</p>
+                        <span id="total-cost-result">$0</span>
+                    </div>
+                    <div class="result-item">
+                        <p>Reduced Absenteeism Savings:</p>
+                        <span id="absenteeism-savings-result">$0</span>
+                    </div>
+                    <div class="result-item">
+                        <p>Insurance Premium Savings:</p>
+                        <span id="insurance-savings-result">$0</span>
+                    </div>
+                    <div class="result-item">
+                        <p>Productivity Gain Value:</p>
+                        <span id="productivity-gain-result">$0</span>
+                    </div>
+                    <div class="result-item summary">
+                        <p>Total Benefits:</p>
+                        <span id="total-benefits-result">$0</span>
+                    </div>
+                    <div class="result-item summary">
+                        <p>Net ROI Value:</p>
+                        <span id="net-roi-result">$0</span>
+                    </div>
+                    <div class="result-item summary">
+                        <p>Return on Investment (ROI):</p>
+                        <span id="roi-percentage-result">0%</span>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="roi-chart"></canvas>
+                </div>
+                <div class="download-buttons">
+                    <button id="download-pdf">Download PDF</button>
+                    <button id="download-csv">Download CSV</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

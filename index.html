@@ -3,94 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wellness Program ROI Calculator</title>
+    <title>Agent X - Custom GPT</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.0/chart.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Wellness Program ROI Calculator</h1>
-        </header>
-        <main>
-            <div class="calculator-form">
-                <form id="roi-form">
-                    <div class="form-group">
-                        <label for="user-email">Your Email Address</label>
-                        <input type="email" id="user-email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="program-cost">Program Cost per Employee ($)</label>
-                        <input type="number" id="program-cost" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="num-employees">Number of Employees Participating</label>
-                        <input type="number" id="num-employees" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="avg-salary">Average Annual Employee Salary ($)</label>
-                        <input type="number" id="avg-salary" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="sick-days-reduced">Annual Sick Days Reduced per Employee</label>
-                        <input type="number" id="sick-days-reduced" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="insurance-reduction">Health Insurance Premium Reduction (%)</label>
-                        <input type="number" id="insurance-reduction" step="0.1" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="productivity-increase">Productivity Increase (%)</label>
-                        <input type="number" id="productivity-increase" step="0.1" required>
-                    </div>
-                    <button type="submit">Calculate ROI</button>
-                </form>
-            </div>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Agent X</div>
+            <nav>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#use-cases">Use Cases</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <a href="https://chat.openai.com/g/your-gpt-link" class="cta-button small" target="_blank">Try It Now</a>
+        </div>
+    </header>
 
-            <div id="results-section" class="results-section" style="display: none;">
-                <h2>Results</h2>
-                <div class="results-grid">
-                    <div class="result-item">
-                        <p>Total Program Cost:</p>
-                        <span id="total-cost-result">$0</span>
-                    </div>
-                    <div class="result-item">
-                        <p>Reduced Absenteeism Savings:</p>
-                        <span id="absenteeism-savings-result">$0</span>
-                    </div>
-                    <div class="result-item">
-                        <p>Insurance Premium Savings:</p>
-                        <span id="insurance-savings-result">$0</span>
-                    </div>
-                    <div class="result-item">
-                        <p>Productivity Gain Value:</p>
-                        <span id="productivity-gain-result">$0</span>
-                    </div>
-                    <div class="result-item summary">
-                        <p>Total Benefits:</p>
-                        <span id="total-benefits-result">$0</span>
-                    </div>
-                    <div class="result-item summary">
-                        <p>Net ROI Value:</p>
-                        <span id="net-roi-result">$0</span>
-                    </div>
-                    <div class="result-item summary">
-                        <p>Return on Investment (ROI):</p>
-                        <span id="roi-percentage-result">0%</span>
-                    </div>
-                </div>
-                <div class="chart-container">
-                    <canvas id="roi-chart"></canvas>
-                </div>
-                <div class="download-buttons">
-                    <button id="download-pdf">Download PDF</button>
-                    <button id="download-csv">Download CSV</button>
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Your Intelligent Assistant for Complex Tasks</h1>
+                <p class="subtitle">Agent X leverages advanced AI to streamline your workflow, solve problems, and generate creative content in seconds.</p>
+                <div class="hero-actions">
+                    <a href="https://chat.openai.com/g/your-gpt-link" class="cta-button primary" target="_blank">Chat with Agent X</a>
+                    <a href="#features" class="cta-button secondary">Learn More</a>
                 </div>
             </div>
-        </main>
-    </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Why Choose Agent X?</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="icon">🚀</div>
+                        <h3>Fast & Efficient</h3>
+                        <p>Get instant answers and results. Agent X is optimized for speed and accuracy.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🧠</div>
+                        <h3>Deep Understanding</h3>
+                        <p>Go beyond simple queries. Agent X understands context and nuance for better results.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🛡️</div>
+                        <h3>Secure & Private</h3>
+                        <p>Your data is handled with care. We prioritize privacy and security in every interaction.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">⚙️</div>
+                        <h3>Customizable</h3>
+                        <p>Tailor the experience to your specific needs with flexible settings and inputs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="use-cases" class="use-cases">
+            <div class="container">
+                <h2>What Can You Do?</h2>
+                <div class="use-case-list">
+                    <div class="use-case-item">
+                        <div class="use-case-text">
+                            <h3>Content Creation</h3>
+                            <p>Generate blog posts, social media captions, and marketing copy that resonates with your audience.</p>
+                        </div>
+                    </div>
+                    <div class="use-case-item">
+                        <div class="use-case-text">
+                            <h3>Code Assistance</h3>
+                            <p>Debug code, write boilerplate, and understand complex algorithms with an AI coding partner.</p>
+                        </div>
+                    </div>
+                    <div class="use-case-item">
+                        <div class="use-case-text">
+                            <h3>Data Analysis</h3>
+                            <p>Summarize reports, extract key insights from data, and visualize trends effortlessly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta-bottom" class="cta-bottom">
+            <div class="container">
+                <h2>Ready to Supercharge Your Productivity?</h2>
+                <p>Join thousands of users who are already achieving more with Agent X.</p>
+                <a href="https://chat.openai.com/g/your-gpt-link" class="cta-button primary large" target="_blank">Get Started Free</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo">Agent X</div>
+                <p>&copy; 2023 Agent X. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
